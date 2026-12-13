@@ -1,0 +1,13 @@
+# secrets
+.env
+*.env
+
+# virtual envs
+myenv/
+venv/
+.venv/
+
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
